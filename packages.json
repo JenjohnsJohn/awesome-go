@@ -1,0 +1,50 @@
+[
+  {
+    "name": "github.com/go-chi/chi/v5",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/github.com/go-chi/chi/v5",
+    "usage": "Compose net/http middleware",
+    "install": "go get github.com/go-chi/chi/v5"
+  },
+  {
+    "name": "github.com/gin-gonic/gin",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/github.com/gin-gonic/gin",
+    "usage": "Group JSON routes",
+    "install": "go get github.com/gin-gonic/gin"
+  },
+  {
+    "name": "github.com/jackc/pgx/v5",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/github.com/jackc/pgx/v5",
+    "usage": "Access PostgreSQL",
+    "install": "go get github.com/jackc/pgx/v5"
+  },
+  {
+    "name": "github.com/spf13/cobra",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/github.com/spf13/cobra",
+    "usage": "Build command trees",
+    "install": "go get github.com/spf13/cobra"
+  },
+  {
+    "name": "go.uber.org/zap",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/go.uber.org/zap",
+    "usage": "Log typed fields",
+    "install": "go get go.uber.org/zap"
+  },
+  {
+    "name": "github.com/stretchr/testify",
+    "category": "go",
+    "registry": "go",
+    "source": "https://pkg.go.dev/github.com/stretchr/testify",
+    "usage": "Compare fixtures",
+    "install": "go get github.com/stretchr/testify"
+  }
+]
